@@ -1,0 +1,32 @@
+{
+  "name": "cadence-electron",
+  "productName": "Cadence",
+  "version": "1.0.4",
+  "description": "The Electron build of Cadence (1.x), kept for side-by-side tests against the Rust build.",
+  "main": "src/main.js",
+  "author": "Geovian",
+  "license": "UNLICENSED",
+  "private": true,
+  "build": {
+    "appId": "com.geovian.cadence",
+    "productName": "Cadence",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Cadence"
+    }
+  }
+}

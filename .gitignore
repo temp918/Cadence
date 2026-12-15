@@ -1,0 +1,8 @@
+node_modules/
+dist/
+test/shots/
+build/.cache/
+dist-clean/
+target/
+*.log
+cadence-data*.json

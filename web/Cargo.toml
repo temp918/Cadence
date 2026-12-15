@@ -1,0 +1,29 @@
+[package]
+name = "cadence-web"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wasm-bindgen = "=0.2.130"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+serde_json = { version = "1", features = ["preserve_order"] }
+serde = { version = "1", features = ["derive"] }
+futures-channel = "0.3"
+
+[dependencies.web-sys]
+version = "0.3"
+features = [
+  "Window", "Document", "Element", "HtmlElement", "Node", "NodeList", "Event", "EventTarget", "MouseEvent", "KeyboardEvent", "KeyboardEventInit",
+  "PointerEvent", "InputEvent", "ClipboardEvent", "DataTransfer", "DataTransferItem", "DataTransferItemList", "DragEvent",
+  "File", "FileList", "Blob", "BlobPropertyBag", "HtmlInputElement", "HtmlTextAreaElement", "HtmlSelectElement", "HtmlButtonElement",
+  "HtmlFormElement", "HtmlImageElement", "CssStyleDeclaration", "DomRect", "DomTokenList", "DomStringMap", "Location",
+  "MediaQueryList", "MediaQueryListEvent", "ResizeObserver", "ResizeObserverEntry", "ImageBitmap", "OffscreenCanvas",
+  "AddEventListenerOptions", "console", "EventInit", "CustomEvent", "CustomEventInit", "Text",
+  "EventListenerOptions", "SvgElement", "HtmlCollection", "Performance", "Headers", "FocusEvent", "Storage", "ScrollIntoViewOptions",
+  "Response", "WheelEvent", "SvgGraphicsElement", "SvgMatrix", "SvgPoint", "SvgsvgElement",
+  "HtmlCanvasElement", "CanvasRenderingContext2d", "CssStyleDeclaration",
+]

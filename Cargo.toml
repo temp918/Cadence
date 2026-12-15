@@ -1,0 +1,22 @@
+[workspace]
+members = ["app", "web", "popup"]
+resolver = "2"
+
+[workspace.package]
+version = "2.0.26"
+edition = "2021"
+authors = ["Geovian"]
+license = "UNLICENSED"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# The UI crates are size-sensitive (they are loaded by the webview on every start).
+[profile.release.package.cadence-web]
+opt-level = "s"
+[profile.release.package.cadence-popup]
+opt-level = "s"
